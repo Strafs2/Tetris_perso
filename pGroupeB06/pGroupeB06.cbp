@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="pGroupeB06" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/pGroupeB06" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add library="sfml-graphics" />
+					<Add library="sfml-window" />
+					<Add library="sfml-system" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/pGroupeB06" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="sfml-graphics" />
+					<Add library="sfml-window" />
+					<Add library="sfml-system" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+		</Compiler>
+		<Unit filename="cb.bmp" />
+		<Unit filename="include/Board.h" />
+		<Unit filename="include/Game.h" />
+		<Unit filename="include/GameEventHandler.h" />
+		<Unit filename="include/GameRenderer.h" />
+		<Unit filename="include/Piece.h" />
+		<Unit filename="include/PieceI.h" />
+		<Unit filename="include/PieceJ.h" />
+		<Unit filename="include/PieceL.h" />
+		<Unit filename="include/PieceO.h" />
+		<Unit filename="include/PieceT.h" />
+		<Unit filename="include/PieceZ.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="src/Board.cpp" />
+		<Unit filename="src/Game.cpp" />
+		<Unit filename="src/GameEventHandler.cpp" />
+		<Unit filename="src/GameRenderer.cpp" />
+		<Unit filename="src/Piece.cpp" />
+		<Unit filename="src/PieceI.cpp" />
+		<Unit filename="src/PieceJ.cpp" />
+		<Unit filename="src/PieceL.cpp" />
+		<Unit filename="src/PieceO.cpp" />
+		<Unit filename="src/PieceT.cpp" />
+		<Unit filename="src/PieceZ.cpp" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
